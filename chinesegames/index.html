@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中文句式學習：以免</title>
+    <style>
+        /* --- 基礎樣式 --- */
+        body {
+            font-family: 'Arial', 'Microsoft YaHei', sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .lesson-header {
+            text-align: center;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #007bff;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #ff5722; /* 橙色強調 */
+            font-size: 1.2em;
+        }
+
+        /* --- 模塊卡片樣式 --- */
+        .module-card {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-left: 5px solid #007bff;
+        }
+
+        .module-card h2 {
+            color: #007bff;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* --- 例句樣式 --- */
+        .sentence-text {
+            font-size: 1.1em;
+            padding: 15px;
+            background: #e6f7ff;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+
+        .action-part {
+            color: #0056b3; /* 藍色：行動 */
+            font-weight: bold;
+        }
+
+        .connector-part {
+            color: #ff5722; /* 橙色：連接詞 */
+            font-style: italic;
+            margin: 0 5px;
+        }
+
+        .result-part {
+            color: #b30000; /* 紅色：避免結果 */
+        }
+
+        .analysis-box {
+            border: 1px dashed #007bff;
+            padding: 10px;
+            margin-top: 10px;
+            background: #f0f8ff;
+        }
+        
+        /* --- 按鈕樣式 --- */
+        button {
+            background-color: #28a745; /* 綠色按鈕 */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        /* --- 習題樣式 --- */
+        .question-block {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        textarea, input[type="text"] {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        #checkFillBtn {
+            margin-top: 10px;
+            background-color: #ffc107;
+            color: #333;
+        }
+        #checkFillBtn:hover {
+            background-color: #e0a800;
+        }
+        
+        .feedback {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="lesson-header">
+        <h1>句式：<span class="highlight">…… 以免 ……</span></h1>
+        <button id="pronounceBtn">🔊 聽發音 ($y\check{\imath} \ mǐan$)</button>
+        <audio id="audioPronounce" src="data:audio/mp3;base64,..."></audio> 
+    </header>
+
+    <section id="explanation" class="module-card">
+        <h2>💡 語法解釋 (yǔ fǎ jiě shì)</h2>
+        <div class="content">
+            <p><strong>「以免」</strong>是一個**連詞**，表示前半句動作的目的是**防止**或**避免**後半句描述的**不利情況**發生。</p>
+            <p><strong>結構：</strong>[行動/做法] + <strong>以免</strong> + [想要避免的不利結果]</p>
+            <p><strong>近義詞：</strong>免得 ($mǐan \ de$)、省得 ($shěng \ de$)</p>
+        </div>
+    </section>
+
+    <section id="example-analysis" class="module-card">
+        <h2>📖 課文例句分析 (lì jù fēn xī)</h2>
+        
+        <p class="sentence-text">
+            <span class="action-part">考試時不要東張西望</span>
+            <span class="connector-part">，以免</span>
+            <span class="result-part">被監考老師誤會你作弊。</span>
+        </p>
+
+        <div class="analysis-box">
+            <p><strong>✅ 行動（做法）：</strong>考試時不要東張西望。</p>
+            <p><strong>🎯 目的（想要避免的結果）：</strong>被監考老師誤會你作弊。</p>
+        </div>
+
+        <h3 style="margin-top: 20px;">🎬 動畫演示區</h3>
+        <div id="animationDemo" style="height: 100px; background: #ffe0b2; border: 1px solid #ff9800; text-align: center; line-height: 100px; color: #795548;">
+            （此處為動畫演示佔位符：演示學生專心 vs 亂看導致誤會的場景）
+        </div>
+    </section>
+    
+    <section id="interactive-quiz" class="module-card">
+        <h2>✍️ 互動習題 (hù dòng xí tí)</h2>
+
+        <div class="question-block" data-question-id="q1">
+            <h3>1. 根據課文例句，想避免發生甚麼事情？</h3>
+            <textarea id="q1_answer" placeholder="請在此輸入答案..." rows="2"></textarea>
+            <button class="check-btn" onclick="checkAnswer('q1')">提交答案</button>
+            <p class="feedback" id="q1_feedback"></p>
+        </div>
+
+        <div class="question-block" data-question-id="q2">
+            <h3>2. 運用「……以免……」的句式，完成句子。</h3>
+            <div class="fill-in-the-blank">
+                <p>
+                    2-1. 不要在公眾場所餵野生雀鳥，<br>
+                    <span class="highlight">以免</span> <input type="text" id="fill1_1" placeholder="填寫句子後半部分（不利結果）">
+                    。
+                </p>
+                <p>
+                    2-2. <input type="text" id="fill2_1" placeholder="填寫句子前半部分（行動/做法）">
+                    <span class="highlight">以免</span> 影響鄰居休息。
+                </p>
+            </div>
+            <button id="checkFillBtn" onclick="checkAnswer('q2')">檢查填空</button>
+            <p class="feedback" id="q2_feedback"></p>
+        </div>
+
+    </section>
+
+    <script>
+        // --- JavaScript 交互邏輯 (實際代碼) ---
+
+        // 1. 發音功能（音頻源需要替換成真實的MP3文件）
+        document.getElementById('pronounceBtn').addEventListener('click', function() {
+            const audio = document.getElementById('audioPronounce');
+            // 由於音頻源是佔位符，這裡會報錯。在實際部署時請放入真實音頻。
+            // audio.play().catch(e => console.error("音頻播放失敗，請檢查音頻源。", e));
+            alert("正在播放 $y\check{\imath} \ mǐan$ 的發音。請確保音頻源文件已正確連接。");
+        });
+
+        // 2. 習題檢查功能
+        function checkAnswer(questionId) {
+            const feedbackElement = document.getElementById(`${questionId}_feedback`);
+            feedbackElement.style.color = 'red';
+            feedbackElement.textContent = ''; // 清空舊反饋
+
+            if (questionId === 'q1') {
+                const answer = document.getElementById('q1_answer').value.trim().toLowerCase();
+                // 檢查是否包含關鍵詞
+                if (answer.includes('誤會') && answer.includes('作弊')) {
+                    feedbackElement.textContent = '🥳 回答正確！目的是避免「被老師誤會作弊」。';
+                    feedbackElement.style.color = 'green';
+                } else if (answer.includes('誤會') || answer.includes('作弊')) {
+                    feedbackElement.textContent = '👍 答對了部分關鍵詞。完整的答案是：被監考老師誤會作弊。';
+                    feedbackElement.style.color = 'orange';
+                } else {
+                    feedbackElement.textContent = '💡 再想想，句子中明確提到是害怕發生「被監考老師誤會作弊」的情況。';
+                }
+            } else if (questionId === 'q2') {
+                const fill1 = document.getElementById('fill1_1').value.trim();
+                const fill2 = document.getElementById('fill2_1').value.trim();
+                let correctCount = 0;
+                let hints = [];
+                
+                // 檢查填空 2-1: 以免 [不利結果]
+                if (fill1.includes('傳播疾病') || fill1.includes('影響公共衛生') || fill1.includes('攻擊') || fill1.includes('傷害')) {
+                    correctCount++;
+                } else {
+                    hints.push("2-1 應填寫餵食野生動物可能帶來的不利結果，如：傳播疾病、影響公共衛生。");
+                }
+
+                // 檢查填空 2-2: [行動/做法] 以免影響鄰居休息
+                if (fill2.includes('請勿大聲喧嘩') || fill2.includes('降低音量') || fill2.includes('小聲說話')) {
+                    correctCount++;
+                } else {
+                    hints.push("2-2 應填寫為了不影響鄰居休息所做的行動，如：晚上請勿大聲喧嘩。");
+                }
+
+                if (correctCount === 2) {
+                    feedbackElement.textContent = '💯 太棒了！兩個句子都使用正確，語意通順！';
+                    feedbackElement.style.color = 'green';
+                } else {
+                    feedbackElement.textContent = `❌ ${2 - correctCount} 處需要調整。提示：${hints.join(" ")}`;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
